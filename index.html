@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah — Livret de cours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="mode-book">
+
+  <!-- Barre de navigation du livre -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#couverture" class="brand" data-go-page="0">
+        <span class="brand-ar">العقيدة الطحاوية</span>
+        <span class="brand-fr">Madrassah Dar El Islah</span>
+      </a>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn" id="btn-toc" aria-expanded="false">Sommaire</button>
+        <button type="button" class="btn" id="btn-mode" title="Basculer entre le mode livre (page par page) et la lecture continue">Tout afficher</button>
+        <button type="button" class="btn" id="btn-prev-top">← Précédent</button>
+        <button type="button" class="btn btn-primary" id="btn-next-top">Suivant →</button>
+      </div>
+    </div>
+
+    <!-- Panneau Sommaire -->
+    <nav class="toc-panel" id="toc-panel" aria-label="Sommaire du livre">
+      <p class="toc-title">Table des matières</p>
+      <div class="toc-grid">
+        <button type="button" class="toc-link" data-go-page="0">
+          <span class="toc-num">I.</span> Couverture &amp; Introduction
+        </button>
+        <button type="button" class="toc-link" data-go-page="1">
+          <span class="toc-num">II.</span> Page Auteur &amp; Contexte
+        </button>
+        <button type="button" class="toc-link" data-go-page="2">
+          <span class="toc-num">1.</span> Préambule &amp; Unicité (A–C, 1–2)
+        </button>
+        <button type="button" class="toc-link" data-go-page="3">
+          <span class="toc-num">2.</span> Transcendance &amp; Puissance (3–9)
+        </button>
+        <button type="button" class="toc-link" data-go-page="4">
+          <span class="toc-num">3.</span> Attributs éternels (10–15)
+        </button>
+        <button type="button" class="toc-link" data-go-page="5">
+          <span class="toc-num">4.</span> Science &amp; Destin (16–21)
+        </button>
+        <button type="button" class="toc-link" data-go-page="6">
+          <span class="toc-num">5.</span> Volonté, Grâce &amp; Justice (22–28)
+        </button>
+        <button type="button" class="toc-link" data-go-page="7">
+          <span class="toc-num">6.</span> La Prophétie de Muḥammad ﷺ (29–30)
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="book-wrapper">
+
+    <!-- ================================================================
+         PAGE 0 : COUVERTURE & INTRODUCTION À LA 'AQIDAH
+         ================================================================ -->
+    <section class="book-page cover-page active-page" id="couverture" data-page-index="0">
+      <div class="cover-emblem">Madrassah Dar El Islah — Notes &amp; Cours</div>
+      <h1 class="cover-title-ar" dir="rtl">العَقِيدَةُ الطَّحَاوِيَّةُ</h1>
+      <p class="cover-title-fr">Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</p>
+      <p class="cover-subtitle">L'exposé de la profession de foi des gens de la Sunnah et du consensus</p>
+
+      <div class="cover-divider"></div>
+
+      <div class="intro-box">
+        <h2>Introduction à la ʿAqīdah (العقيدة)</h2>
+        <p>
+          La <strong>ʿAqīdah</strong> est la croyance : c'est littéralement le <em>« nœud »</em> (ce qui lie fermement le cœur) entre nous et Allah. C'est la science la plus importante de la religion (<em>ad-Dīn</em>).
+        </p>
+        <p>
+          Le musulman doit croire fermement à certaines vérités et faire très attention à ne pas tomber dans de fausses croyances.
+        </p>
+        <ul>
+          <li>
+            <strong>Exemple 1 :</strong> Quelqu'un qui dit <em>« J'ai fait trop de péchés, Allah ne me pardonnera jamais »</em> commet un acte de mécréance (car cela revient à nier ou limiter la miséricorde d'Allah) et sort de l'Islam. Il en est de même pour celui qui diminue l'une des qualités d'Allah.
+          </li>
+          <li>
+            <strong>Exemple 2 :</strong> Accuser quelqu'un de ne pas être musulman (<em>takfīr</em>) sans preuves claires constitue un grave acte de mécréance (<em>kufr</em>).
+          </li>
+          <li>
+            <strong>Définition de la science :</strong> « La science, c'est ce qui est connu. » Et le mot <em>Āyah</em> (<span class="ar-inline">آيَة</span>) signifie avant tout <strong>« signe »</strong>, et pas simplement « verset ».
+          </li>
+        </ul>
+      </div>
+
+      <div style="margin-top: 1.75rem;">
+        <button type="button" class="btn btn-primary" data-go-page="1">Découvrir la page de l'auteur →</button>
+      </div>
+
+      <div class="page-footer">
+        <span>Dar El Islah</span>
+        <span class="page-number">— Couverture —</span>
+        <span>ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PAGE 1 : PAGE AUTEUR & CONTEXTE HISTORIQUE
+         ================================================================ -->
+    <section class="book-page" id="auteur" data-page-index="1">
+      <div class="page-header">
+        <span>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+        <span class="page-header-ar">مَدْرَسَةُ دَارِ الْإِصْلَاحِ</span>
+      </div>
+
+      <p class="chapter-kicker">Présentation de l'auteur</p>
+      <h2 class="chapter-title">L'Imam Abū Jaʿfar aṭ-Ṭaḥāwī</h2>
+      <p class="chapter-subtitle-ar">الْإِمَامُ أَبُو جَعْفَرٍ أَحْمَدُ بْنُ مُحَمَّدِ بْنِ سَلَامَةَ الْأَزْدِيُّ الطَّحَاوِيُّ</p>
+
+      <div class="author-card">
+        <p style="margin-top: 0;">
+          L'auteur de cet ouvrage fondamental est l'Imam, le très grand savant et « preuve de l'Islam » (<em>Ḥujjat al-Islām</em>) <strong>Abū Jaʿfar Aḥmad ibn Muḥammad ibn Salāmah al-Azdī al-Warrāq aṭ-Ṭaḥāwī</strong> (qu'Allah lui fasse miséricorde).
+        </p>
+
+        <div class="author-facts">
+          <div class="fact-item">
+            <span class="fact-label">Origines &amp; résidence</span>
+            <span class="fact-value">Né à Ṭaḥā (Égypte), parents originaires du Yémen (tribu d'Azd)</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">Naissance</span>
+            <span class="fact-value">229 H (843/844) ou 239 H (853)*</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">Décès</span>
+            <span class="fact-value">321 H (933 ap. J.-C.) en Égypte</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">École juridique</span>
+            <span class="fact-value">Hanafite (<em>Ḥanafī</em>)</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">Surnom (<em>Al-Warrāq</em>)</span>
+            <span class="fact-value">Copiste / libraire (son métier ou celui de sa famille)</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">Époque</span>
+            <span class="fact-value">Apogée du <em>fiqh</em> et du <em>ḥadīth</em> (fin IIIᵉ / début IVᵉ siècle H)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="note-precision">
+        <strong>Précision historique sur sa date de naissance :</strong> Les historiens citent deux avis pour sa naissance : <strong>229 H (843–844)</strong> ou <strong>239 H (853)</strong>. Comme l'Imam Aḥmad ibn Ḥanbal est décédé en <strong>241 H (855)</strong>, l'Imam aṭ-Ṭaḥāwī avait environ <strong>12 ans</strong> selon le premier avis (229 H), ou seulement <strong>2 ans</strong> selon le second (239 H).
+      </div>
+
+      <h3 class="section-heading">Son époque et les savants</h3>
+      <p>
+        L'Imam aṭ-Ṭaḥāwī a vécu à une époque où les sciences religieuses — particulièrement le <em>fiqh</em> (jurisprudence) et le <em>ḥadīth</em> — étaient à leur apogée. Il a ainsi pu connaître et profiter des travaux des plus grands savants du hadith de son temps, tels que <strong>l'Imam al-Bukhārī</strong>, <strong>l'Imam Muslim</strong> et <strong>Abū Dāwūd</strong>.
+      </p>
+      <p>
+        Concernant les générations de l'Islam mentionnées dans le cours :
+      </p>
+      <ul>
+        <li><strong>Les Compagnons (<em>Ṣaḥābah</em>) :</strong> celui qui a vu ou entendu le Prophète (ﷺ) en étant musulman et qui est mort musulman.</li>
+        <li><strong>Les Successeurs (<em>Tābiʿūn</em>) :</strong> ceux qui ont rencontré les Compagnons en étant musulmans et sont morts musulmans.</li>
+        <li><strong>Les Successeurs des Successeurs (<em>Atbāʿ at-Tābiʿīn</em>) :</strong> la 3ᵉ génération. L'Imam aṭ-Ṭaḥāwī a vécu juste après eux (fin du IIIᵉ / début du IVᵉ siècle de l'Hégire).</li>
+      </ul>
+
+      <h3 class="section-heading">À propos du livre</h3>
+      <p>
+        <strong>Titre complet :</strong> <em>Bayān ʿAqīdat Ahl as-Sunnah wa-l-Jamāʿah</em> (<span class="ar-inline">بَيَانُ عَقِيدَةِ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ</span>), c'est-à-dire <em>« La clarification de la croyance des gens de la Sunnah et du consensus »</em>, communément appelé <em>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</em>.
+      </p>
+      <p>
+        Parmi les livres de croyance, c'est l'un de ceux qui recueillent le plus large consensus auprès des savants et des étudiants en sciences religieuses (tout comme <em>Ṣaḥīḥ al-Bukhārī</em> est une référence majeure pour les savants et étudiants en science du hadith).
+      </p>
+
+      <div class="page-footer">
+        <span>Page Auteur</span>
+        <span class="page-number">— ii —</span>
+        <span>Biographie &amp; Contexte</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PAGE 2 (FEUILLE 1) : PRÉAMBULE & UNICITÉ D'ALLAH (A, B, C, 1, 2)
+         ================================================================ -->
+    <section class="book-page" id="page-1" data-page-index="2">
+      <div class="page-header">
+        <span>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+        <span class="page-header-ar">مَدْرَسَةُ دَارِ الْإِصْلَاحِ</span>
+      </div>
+
+      <p class="chapter-kicker">Chapitre I</p>
+      <h2 class="chapter-title">Préambule &amp; Unicité d'Allah</h2>
+
+      <!-- Article A -->
+      <article class="article-block" id="art-A">
+        <div class="matn-box">
+          <span class="matn-badge letter">A</span>
+          <p class="matn-arabic">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ، الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. Les louanges sont à Allah, Seigneur et Éducateur de l'univers et des mondes.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Le nom <strong>Rabb</strong> (<span class="ar-inline">رَبٌّ</span>) est lié à la racine de <strong>Tarbiyah</strong> (<span class="ar-inline">تَرْبِيَة</span>) qui signifie <em>l'éducation</em> : éduquer, protéger et subvenir aux besoins. Allah est donc à la fois le Seigneur et l'Éducateur des mondes.
+          </p>
+          <p>
+            <em>Remarque du cours :</em> le mot <strong>Āyah</strong> (<span class="ar-inline">آيَة</span>) signifie d'abord « signe » (et pas seulement « verset »). Il a également été rappelé en introduction orale que les premiers arrivés à Mayotte étaient des musulmans qui, ne trouvant personne sur place à qui faire la <em>daʿwah</em>, sont repartis.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article B -->
+      <article class="article-block" id="art-B">
+        <div class="matn-box">
+          <span class="matn-badge letter">B</span>
+          <p class="matn-arabic">قَالَ الْعَلَّامَةُ حُجَّةُ الْإِسْلَامِ أَبُو جَعْفَرٍ الْوَرَّاقُ الطَّحَاوِيُّ – بِمِصْرَ – رَحِمَهُ اللهُ:</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Le très savant, la preuve de l'Islam, Abū Jaʿfar al-Warrāq (« le copiste de livres ») aṭ-Ṭaḥāwī — en Égypte, lui qui vient de Ṭaḥā — qu'Allah lui fasse miséricorde, a dit :
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            <strong>Al-Warrāq</strong> (<span class="ar-inline">الْوَرَّاقُ</span>) désigne le copiste de livres (soit son propre métier, soit celui de sa famille). <strong>Aṭ-Ṭaḥāwī</strong> indique qu'il vient de Ṭaḥā, en Égypte.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article C -->
+      <article class="article-block" id="art-C">
+        <div class="matn-box">
+          <span class="matn-badge letter">C</span>
+          <p class="matn-arabic">هَذَا ذِكْرُ بَيَانِ عَقِيدَةِ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ، عَلَى مَذْهَبِ فُقَهَاءِ الْمِلَّةِ: أَبِي حَنِيفَةَ النُّعْمَانِ بْنِ ثَابِتٍ الْكُوفِيِّ، وَأَبِي يُوسُفَ يَعْقُوبَ بْنِ إِبْرَاهِيمَ الْأَنْصَارِيِّ، وَأَبِي عَبْدِ اللهِ مُحَمَّدِ بْنِ الْحَسَنِ الشَّيْبَانِيِّ – رِضْوَانُ اللهِ عَلَيْهِمْ أَجْمَعِينَ – وَمَا يَعْتَقِدُونَ مِنْ أُصُولِ الدِّينِ، وَيَدِينُونَ بِهِ رَبَّ الْعَالَمِينَ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Voici ce qu'a dit l'Imam : ceci est l'exposé de la profession de foi des gens de la Sunnah et du consensus, en conformité avec la doctrine des juristes de la communauté — Abū Ḥanīfah an-Nuʿmān ibn Thābit al-Kūfī, Abū Yūsuf Yaʿqūb ibn Ibrāhīm al-Anṣārī et Abū ʿAbdillāh Muḥammad ibn al-Ḥasan ash-Shaybānī (qu'Allah soit satisfait d'eux tous) — ainsi que ce qu'ils professent concernant les fondements de la religion et par lequel ils adorent le Seigneur des mondes.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 1 -->
+      <article class="article-block" id="art-1">
+        <div class="matn-box">
+          <span class="matn-badge">1</span>
+          <p class="matn-arabic">نَقُولُ فِي تَوْحِيدِ اللهِ – مُعْتَقِدِينَ بِتَوْفِيقِ اللهِ – : إِنَّ اللهَ وَاحِدٌ لَا شَرِيكَ لَهُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Nous disons concernant le Tawḥīd d'Allah — en croyant avec l'assistance d'Allah — : certainement Allah est Unique, Il n'a aucun associé.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            <strong>Pourquoi dire « Allah » plutôt que « Dieu » ?</strong> Le terme français « Dieu » ne convient pas pleinement pour traduire <em>Allāh</em> (<span class="ar-inline">اللهُ</span>), car le mot « dieu » peut être genré ou mis au pluriel (comme <em>déos</em>, <em>Zeus</em>, « le dieu des dieux »). Allah n'a pas de nom figé par des catégories humaines.
+          </p>
+          <p>
+            <strong>L'argument de l'empêchement réciproque :</strong> S'il y avait deux dieux, ce serait le chaos total : les deux auraient des décisions contradictoires. Logiquement, il est impossible d'avoir deux divinités. Par définition, Dieu est Tout-Puissant ; si on Lui retire cet attribut (ou s'Il peut être empêché par un autre), Il ne peut plus être considéré comme Dieu.
+          </p>
+          <p>
+            <strong>Qu'est-ce que le Tawḥīd ?</strong> C'est comprendre qu'il n'y a qu'Allah : le monothéisme pur. <em>Tawḥīd</em> signifie rassembler et rendre un, à l'opposé du <em>shirk</em> (qui signifie diviser / associer). Allah n'a pas d'image ; Il est Lumière, mais il ne faut jamais Lui donner d'image.
+          </p>
+          <p>
+            <strong>Les deux piliers de la parole <span class="ar-inline">لَا إِلَهَ إِلَّا اللهُ</span> :</strong>
+          </p>
+          <ul>
+            <li><span class="ar-inline">لَا إِلَهَ</span> — <strong>La négation</strong> (<span class="ar-inline">النَّفْي</span>) : nier toute autre divinité.</li>
+            <li><span class="ar-inline">إِلَّا اللهُ</span> — <strong>L'affirmation</strong> (<span class="ar-inline">الْإِثْبَات</span>) : affirmer qu'Allah seul est Dieu.</li>
+          </ul>
+          <p><em>Note :</em> L'amour envers les créatures doit toujours rester mesuré.</p>
+        </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="article-block" id="art-2">
+        <div class="matn-box">
+          <span class="matn-badge">2</span>
+          <p class="matn-arabic">وَلَا شَيْءَ مِثْلُهُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Et rien ne Lui est semblable.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Il ne faut jamais donner d'image à Allah — pas même une simple image mentale — et ne jamais Lui attribuer de traits physiques humains (l'anthropomorphisme est interdit, voir le verset cité à l'article 17).
+          </p>
+          <p>
+            Il ne faut pas non plus associer quelqu'un aux qualités d'Allah, que ce soit à 10 %, 5 % ou 1 %. Il est interdit de faire les éloges de quelqu'un comme on le fait pour Allah.
+          </p>
+          <p>
+            <strong>La nuance de l'article défini « Al- » (<span class="ar-inline">الـ</span> = « le ») :</strong> Quelqu'un peut être appelé <em>Malik</em> (roi), mais pas <em>Al-Malik</em> (Le Roi absolu).
+          </p>
+          <ul>
+            <li><span class="ar-inline">مَالِك</span> (<em>Mālik</em>) : roi des personnes / possesseur.</li>
+            <li><span class="ar-inline">مَلِيك</span> (<em>Malīk</em>) : roi des terres (Celui qui possède).</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="page-footer">
+        <span>Articles A–C, 1–2</span>
+        <span class="page-number">— 1 —</span>
+        <span>Feuille 1</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PAGE 3 (FEUILLE 2) : TRANSCENDANCE & PUISSANCE (3 à 9)
+         ================================================================ -->
+    <section class="book-page" id="page-2" data-page-index="3">
+      <div class="page-header">
+        <span>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+        <span class="page-header-ar">مَدْرَسَةُ دَارِ الْإِصْلَاحِ</span>
+      </div>
+
+      <p class="chapter-kicker">Chapitre II</p>
+      <h2 class="chapter-title">Transcendance, Éternité &amp; Puissance</h2>
+
+      <!-- Article 3 -->
+      <article class="article-block" id="art-3">
+        <div class="matn-box">
+          <span class="matn-badge">3</span>
+          <p class="matn-arabic">وَلَا شَيْءَ يُعْجِزُهُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Et rien ne saurait Le rendre impuissant.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            On ne peut pas réduire la puissance d'Allah. Si l'on prononce une phrase qui limite Allah, alors on ne parle plus de Lui. On ne parle d'Allah qu'en bien.
+          </p>
+          <p>
+            L'impuissance concerne celui qui a des besoins ; celui qui est impuissant ne peut être Allah. Allah n'a aucune limite.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 4 -->
+      <article class="article-block" id="art-4">
+        <div class="matn-box">
+          <span class="matn-badge">4</span>
+          <p class="matn-arabic">وَلَا إِلَهَ غَيْرُهُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il n'est pas de divinité en dehors de Lui.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            On ne met jamais en opposition Allah et Shayṭān : la comparaison n'a même pas lieu d'être. Shayṭān n'a de pouvoir sur l'homme que ce qu'Allah lui permet.
+          </p>
+          <p>
+            Tout vient d'Allah, le bien comme le mal (dans leur création). Shayṭān peut influencer par la suggestion, mais il ne crée rien. Personne ne peut s'opposer à Allah.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 5 -->
+      <article class="article-block" id="art-5">
+        <div class="matn-box">
+          <span class="matn-badge">5</span>
+          <p class="matn-arabic">قَدِيمٌ بِلَا ابْتِدَاءٍ، دَائِمٌ بِلَا انْتِهَاءٍ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il est de toute éternité sans commencement. Il subsiste à jamais sans fin.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Ne jamais dire qu'Allah est « ancien » (au sens humain) : Il est <strong>Éternel</strong>. Il n'y avait rien avant Allah car Il a toujours existé : il n'y avait pas d'« avant ».
+          </p>
+          <p>
+            Toute chose a un début et une fin, sauf Allah : Il était là avant tout et Il sera là après tout.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 6 -->
+      <article class="article-block" id="art-6">
+        <div class="matn-box">
+          <span class="matn-badge">6</span>
+          <p class="matn-arabic">لَا يَفْنَى وَلَا يَبِيدُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il ne s'éteint pas et ne disparaît pas.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Allah ne mourra jamais.
+          </p>
+          <p>
+            À propos de la racine <span class="ar-inline">يَفْنَى</span> (<em>fanāʾ</em> / extinction) : chez les gens de piété, le <em>fanāʾ</em> désigne le plus haut degré de la foi, « l'effacement de soi ». Pour atteindre ce niveau de piété, il faut comprendre qu'on ne possède rien — pas même soi-même — et que c'est Allah qui possède tout. Celui qui l'applique véritablement n'a plus de rapport de possession égoïste. (Quant à Allah, Il est au-dessus de toute disparition.)
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 7 -->
+      <article class="article-block" id="art-7">
+        <div class="matn-box">
+          <span class="matn-badge">7</span>
+          <p class="matn-arabic">وَلَا يَكُونُ إِلَّا مَا يُرِيدُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Et rien n'advient sinon ce qu'Il veut.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Il n'y a que ce qu'Allah veut qui se réalise. Que ce soit le bien ou le mal, rien ne se produit sans la volonté d'Allah. Tout ce qu'Allah veut se réalise ; la volonté propre de l'être humain ne suffit pas à elle seule pour qu'une chose se produise.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 8 -->
+      <article class="article-block" id="art-8">
+        <div class="matn-box">
+          <span class="matn-badge">8</span>
+          <p class="matn-arabic">لَا تَبْلُغُهُ الْأَوْهَامُ، وَلَا تُدْرِكُهُ الْأَفْهَامُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Les imaginations ne peuvent L'atteindre, et les intelligences ne peuvent Le saisir / Le comprendre.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>Aucune image ne représente Allah.</p>
+        </div>
+      </article>
+
+      <!-- Article 9 -->
+      <article class="article-block" id="art-9">
+        <div class="matn-box">
+          <span class="matn-badge">9</span>
+          <p class="matn-arabic">وَلَا يُشْبِهُ الْأَنَامَ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il ne ressemble pas aux créatures.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Il ne ressemble pas aux créatures qui dorment. Il n'a pas besoin de repos : toutes les créatures ont besoin de repos d'une manière ou d'une autre, mais aucune fatigue ne touche Allah.
+          </p>
+        </div>
+      </article>
+
+      <div class="page-footer">
+        <span>Articles 3–9</span>
+        <span class="page-number">— 2 —</span>
+        <span>Feuille 2</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PAGE 4 (FEUILLE 3) : ATTRIBUTS ÉTERNELS (10 à 15)
+         ================================================================ -->
+    <section class="book-page" id="page-3" data-page-index="4">
+      <div class="page-header">
+        <span>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+        <span class="page-header-ar">مَدْرَسَةُ دَارِ الْإِصْلَاحِ</span>
+      </div>
+
+      <p class="chapter-kicker">Chapitre III</p>
+      <h2 class="chapter-title">Les Attributs éternels d'Allah</h2>
+
+      <!-- Article 10 -->
+      <article class="article-block" id="art-10">
+        <div class="matn-box">
+          <span class="matn-badge">10</span>
+          <p class="matn-arabic">حَيٌّ لَا يَمُوتُ، قَيُّومٌ لَا يَنَامُ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Vivant qui ne meurt pas, Subsistant par Lui-même qui ne dort pas.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Allah possède des qualités dont l'opposé ne Lui convient jamais (comme la mort ou le sommeil). En revanche, Il possède aussi des qualités dont les deux opposés Lui conviennent (comme donner la vie et donner la mort). On ne s'oppose pas à Allah.
+          </p>
+          <p>
+            Allah maintient l'univers par Sa qualité de <strong>Qayyūm</strong> (<span class="ar-inline">قَيُّومٌ</span>). Les savants disent que si Allah dormait, tout serait immédiatement détruit : c'est Lui qui maintient toute chose.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 11 -->
+      <article class="article-block" id="art-11">
+        <div class="matn-box">
+          <span class="matn-badge">11</span>
+          <p class="matn-arabic">خَالِقٌ بِلَا حَاجَةٍ، رَازِقٌ بِلَا مَؤُونَةٍ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Créateur sans en avoir besoin, Pourvoyeur sans que cela Lui coûte.</p>
+        </div>
+      </article>
+
+      <!-- Article 12 -->
+      <article class="article-block" id="art-12">
+        <div class="matn-box">
+          <span class="matn-badge">12</span>
+          <p class="matn-arabic">مُمِيتٌ بِلَا مَخَافَةٍ، بَاعِثٌ بِلَا مَشَقَّةٍ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il donne la mort sans rien redouter, et Il ressuscite sans la moindre peine.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Note du cours</span>
+          <p>
+            <span class="ar-inline">بِلَا مَخَافَةٍ</span> : sans aucune peur ni crainte. — <span class="ar-inline">بِلَا مَشَقَّةٍ</span> : sans peine, sans se lasser ni rencontrer de difficulté.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 13 -->
+      <article class="article-block" id="art-13">
+        <div class="matn-box">
+          <span class="matn-badge">13</span>
+          <p class="matn-arabic">مَا زَالَ بِصِفَاتِهِ قَدِيمًا قَبْلَ خَلْقِهِ، لَمْ يَزْدَدْ بِكَوْنِهِمْ شَيْئًا لَمْ يَكُنْ قَبْلَهُمْ مِنْ صِفَتِهِ، وَكَمَا كَانَ بِصِفَاتِهِ أَزَلِيًّا كَذَلِكَ لَا يَزَالُ عَلَيْهَا أَبَدِيًّا.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Il n'a cessé d'être avec Ses attributs éternels avant Sa création ; l'apparition des créatures ne Lui a rien ajouté à Ses attributs qu'Il n'eût déjà auparavant. Et de même qu'Il était avec Ses attributs de toute éternité, de même Il y demeure à jamais.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 14 -->
+      <article class="article-block" id="art-14">
+        <div class="matn-box">
+          <span class="matn-badge">14</span>
+          <p class="matn-arabic">لَيْسَ مُنْذُ خَلَقَ الْخَلْقَ اسْتَفَادَ اسْمَ "الْخَالِقِ"، وَلَا بِإِحْدَاثِهِ الْبَرِيَّةَ اسْتَفَادَ اسْمَ "الْبَارِي".</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Ce n'est pas depuis la création des créatures qu'Il a acquis le nom de Créateur, ni par l'apparition des êtres qu'Il a acquis le nom de Façonneur.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 15 -->
+      <article class="article-block" id="art-15">
+        <div class="matn-box">
+          <span class="matn-badge">15</span>
+          <p class="matn-arabic">لَهُ مَعْنَى الرُّبُوبِيَّةِ وَلَا مَرْبُوبَ، وَمَعْنَى الْخَالِقِ وَلَا مَخْلُوقَ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Il possède le sens de la seigneurie sans qu'il y ait de sujet régi, et le sens de créateur sans qu'il y ait de créature.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Un humain a besoin d'avoir un peuple pour être un roi. Allah, Lui, est Seigneur sans même avoir besoin de sujets.
+          </p>
+          <p>
+            Allah est <strong>Rabb</strong> (<span class="ar-inline">رَبٌّ</span>), qui a la racine de <em>tarbiyah</em> et signifie « l'Éducateur » : Allah rend meilleur par l'épreuve.
+          </p>
+        </div>
+      </article>
+
+      <div class="page-footer">
+        <span>Articles 10–15</span>
+        <span class="page-number">— 3 —</span>
+        <span>Feuille 3</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PAGE 5 (FEUILLE 4) : CRÉATION, SCIENCE & DESTIN (16 à 21)
+         ================================================================ -->
+    <section class="book-page" id="page-4" data-page-index="5">
+      <div class="page-header">
+        <span>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+        <span class="page-header-ar">مَدْرَسَةُ دَارِ الْإِصْلَاحِ</span>
+      </div>
+
+      <p class="chapter-kicker">Chapitre IV</p>
+      <h2 class="chapter-title">Création, Science &amp; Destin (<em>Al-Qadar</em>)</h2>
+
+      <!-- Article 16 -->
+      <article class="article-block" id="art-16">
+        <div class="matn-box">
+          <span class="matn-badge">16</span>
+          <p class="matn-arabic">وَكَمَا أَنَّهُ مُحْيِي الْمَوْتَى بَعْدَمَا أَحْيَا اسْتَحَقَّ هَذَا الِاسْمَ قَبْلَ إِحْيَائِهِمْ، كَذَلِكَ اسْتَحَقَّ اسْمَ الْخَالِقِ قَبْلَ إِنْشَائِهِمْ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Et de même qu'Il fait revivre les morts après leur avoir donné la vie, Il mérite ce nom avant même de les faire revivre. De la même manière, Il mérite le nom de Créateur avant même de les créer.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 17 -->
+      <article class="article-block" id="art-17">
+        <div class="matn-box">
+          <span class="matn-badge">17</span>
+          <p class="matn-arabic">ذَلِكَ بِأَنَّهُ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، وَكُلُّ شَيْءٍ إِلَيْهِ فَقِيرٌ، وَكُلُّ أَمْرٍ عَلَيْهِ يَسِيرٌ، لَا يَحْتَاجُ إِلَى شَيْءٍ، ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ﴾ [الشورى: 11].</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Ceci parce qu'Il est capable de toute chose, et toute chose est à Son égard pauvre (dépendante), et toute chose est facile pour Allah. Il n'a besoin de rien, rien ne Lui ressemble, et Il est l'Audient et le Clairvoyant.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours — Al-Qadar (le destin)</span>
+          <p>
+            <strong>Allah peut tout.</strong> La question du destin est complexe, et certains refusent d'y croire par peur d'un manque de liberté de choix. Pourtant, <em>Al-Qadr</em> est un pilier de la foi : celui qui n'y croit pas sort de l'Islam.
+          </p>
+          <p><strong>Les deux domaines de l'existence humaine :</strong></p>
+          <ul>
+            <li>
+              <span class="ar-inline">اِضْطِرَارِيّ</span> (<em>Iḍṭirārī</em> — contraint) : ce à quoi l'on est soumis sans avoir de choix (ex. : lieu de naissance, taille...). Il n'y aura pas de questionnement là-dessus car ce n'est pas volontaire.
+            </li>
+            <li>
+              <span class="ar-inline">اِخْتِيَارِيّ</span> (<em>Ikhtiyārī</em> — volontaire) : ce où l'on a un choix. C'est sur nos choix que nous serons jugés.
+            </li>
+          </ul>
+          <p>
+            <strong>Le chemin du destin :</strong> Le destin est une ligne continue de notre vie dans laquelle se trouvent des bifurcations selon nos choix, menant finalement vers le Paradis ou l'Enfer.
+          </p>
+
+          <!-- Schéma reproduit des notes -->
+          <div class="diagram-box">
+            <svg viewBox="0 0 640 165" width="100%" height="auto" role="img" aria-label="Schéma du destin et des bifurcations de choix vers le Paradis ou l'Enfer">
+              <!-- Ligne principale et bifurcations -->
+              <line x1="30" y1="88" x2="120" y2="88" stroke="#1d5669" stroke-width="3" />
+              <circle cx="120" cy="88" r="4" fill="#a57b37" />
+              <!-- Bifurcation 1 -->
+              <polyline points="120,88 155,62 195,62" fill="none" stroke="#1d5669" stroke-width="2.5" />
+              <polyline points="120,88 155,114 195,114" fill="none" stroke="#8d8477" stroke-width="2" stroke-dasharray="4 3" />
+              <circle cx="195" cy="62" r="4" fill="#a57b37" />
+              <circle cx="195" cy="114" r="3.5" fill="#8d8477" />
+              <!-- Bifurcation 2 -->
+              <polyline points="195,62 230,88 285,88" fill="none" stroke="#1d5669" stroke-width="2.5" />
+              <polyline points="195,62 230,42 270,42" fill="none" stroke="#8d8477" stroke-width="2" stroke-dasharray="4 3" />
+              <circle cx="285" cy="88" r="4" fill="#a57b37" />
+              <!-- Bifurcation 3 -->
+              <polyline points="285,88 320,62 355,62" fill="none" stroke="#1d5669" stroke-width="2.5" />
+              <polyline points="285,88 320,118 355,118" fill="none" stroke="#8d8477" stroke-width="2" stroke-dasharray="4 3" />
+              <polyline points="355,62 390,88 430,88" fill="none" stroke="#1d5669" stroke-width="2.5" />
+              <circle cx="430" cy="88" r="4" fill="#a57b37" />
+              <!-- Vers Paradis / Enfer -->
+              <line x1="430" y1="88" x2="465" y2="54" stroke="#1d5669" stroke-width="2.5" />
+              <line x1="430" y1="88" x2="465" y2="122" stroke="#8d8477" stroke-width="2" />
+              <!-- Séparateur -->
+              <line x1="472" y1="22" x2="472" y2="148" stroke="#655d52" stroke-width="1.5" />
+              <line x1="472" y1="88" x2="615" y2="88" stroke="#655d52" stroke-width="1.5" />
+
+              <!-- Textes -->
+              <text x="55" y="74" font-family="Crimson Pro, Georgia, serif" font-size="16" fill="#221f1a" font-weight="600">Destin</text>
+              <text x="165" y="48" font-family="Crimson Pro, Georgia, serif" font-size="16" fill="#a57b37" font-weight="600">Choix</text>
+              <text x="505" y="64" font-family="Crimson Pro, Georgia, serif" font-size="20" fill="#1d5669" font-weight="700" letter-spacing="2">PARADIS</text>
+              <text x="512" y="126" font-family="Crimson Pro, Georgia, serif" font-size="20" fill="#655d52" font-weight="700" letter-spacing="2">ENFER</text>
+            </svg>
+            <div class="diagram-caption">Représentation issue du cahier : la ligne du destin jalonnée par nos choix.</div>
+          </div>
+
+          <p style="margin-top: 0.75rem;">
+            <strong>Âme, corps et djinns :</strong> Les hommes et les djinns sont immortels par leur âme (et non par leur corps). Les <em>shayāṭīn</em> (démons) peuvent être issus des djinns comme des humains.
+          </p>
+          <p>
+            <strong>Inscription du destin :</strong> Le destin est déterminé au moment où l'âme est insufflée, au moment de la conception dans le ventre de sa mère.
+          </p>
+          <p>
+            <strong>L'épreuve personnelle :</strong> Chaque personne a une épreuve majeure (« absolue ») attribuée dès la naissance. Celui qui réussit cette épreuve en luttant contre elle combat son plus grand problème et recevra une immense récompense. Le plus important, c'est le chemin et l'effort.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 18 -->
+      <article class="article-block" id="art-18">
+        <div class="matn-box">
+          <span class="matn-badge">18</span>
+          <p class="matn-arabic">خَلَقَ الْخَلْقَ بِعِلْمِهِ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il a créé la création par Sa science.</p>
+        </div>
+      </article>
+
+      <!-- Article 19 -->
+      <article class="article-block" id="art-19">
+        <div class="matn-box">
+          <span class="matn-badge">19</span>
+          <p class="matn-arabic">وَقَدَّرَ لَهُمْ أَقْدَارًا.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Et Il a fixé pour eux des décrets.</p>
+        </div>
+      </article>
+
+      <!-- Article 20 -->
+      <article class="article-block" id="art-20">
+        <div class="matn-box">
+          <span class="matn-badge">20</span>
+          <p class="matn-arabic">وَضَرَبَ لَهُمْ آجَالًا.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Et Il a fixé pour eux un terme.</p>
+        </div>
+      </article>
+
+      <!-- Article 21 -->
+      <article class="article-block" id="art-21">
+        <div class="matn-box">
+          <span class="matn-badge">21</span>
+          <p class="matn-arabic">وَلَمْ يَخْفَ عَلَيْهِ شَيْءٌ قَبْلَ أَنْ يَخْلُقَهُمْ، وَعَلِمَ مَا هُمْ عَامِلُونَ قَبْلَ أَنْ يَخْلُقَهُمْ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Rien ne Lui était caché avant qu'Il ne les créât, et Il savait avant même de les créer ce qu'ils allaient accomplir.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Ce qu'Allah sait, c'est ce qui est écrit. Allah savait toute chose avant même que la Plume ou la Tablette Préservée n'existent et n'écrivent.
+          </p>
+        </div>
+      </article>
+
+      <div class="page-footer">
+        <span>Articles 16–21</span>
+        <span class="page-number">— 4 —</span>
+        <span>Feuille 4</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PAGE 6 (FEUILLE 5) : VOLONTÉ, GRÂCE & JUSTICE (22 à 28)
+         ================================================================ -->
+    <section class="book-page" id="page-5" data-page-index="6">
+      <div class="page-header">
+        <span>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+        <span class="page-header-ar">مَدْرَسَةُ دَارِ الْإِصْلَاحِ</span>
+      </div>
+
+      <p class="chapter-kicker">Chapitre V</p>
+      <h2 class="chapter-title">Volonté divine, Grâce &amp; Justice</h2>
+
+      <!-- Article 22 -->
+      <article class="article-block" id="art-22">
+        <div class="matn-box">
+          <span class="matn-badge">22</span>
+          <p class="matn-arabic">وَأَمَرَهُمْ بِطَاعَتِهِ، وَنَهَاهُمْ عَنْ مَعْصِيَتِهِ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il a ordonné d'obéir, et Il leur a interdit de désobéir.</p>
+        </div>
+      </article>
+
+      <!-- Article 23 -->
+      <article class="article-block" id="art-23">
+        <div class="matn-box">
+          <span class="matn-badge">23</span>
+          <p class="matn-arabic">وَكُلُّ شَيْءٍ يَجْرِي بِتَقْدِيرِهِ وَمَشِيئَتِهِ، وَمَشِيئَتُهُ تَنْفُذُ، لَا مَشِيئَةَ لِلْعِبَادِ إِلَّا مَا شَاءَ لَهُمْ، فَمَا شَاءَ لَهُمْ كَانَ، وَمَا لَمْ يَشَأْ لَمْ يَكُنْ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Et toute chose se déroule selon Son décret et Sa volonté. Sa volonté s'accomplit. Les serviteurs n'ont pas de volonté autre que celle qu'Il a voulue pour eux : ce qu'Il a voulu pour eux advient, et ce qu'Il n'a pas voulu n'advient pas.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            L'être humain peut vouloir quelque chose : l'action, la volonté et l'intention appartiennent à l'homme, mais la force et la puissance de les réaliser n'appartiennent qu'à Allah.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 24 -->
+      <article class="article-block" id="art-24">
+        <div class="matn-box">
+          <span class="matn-badge">24</span>
+          <p class="matn-arabic">يَهْدِي مَنْ يَشَاءُ، وَيَعْصِمُ وَيُعَافِي فَضْلًا، وَيُضِلُّ مَنْ يَشَاءُ، وَيَخْذُلُ وَيَبْتَلِي عَدْلًا.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Il guide qui Il veut, Il préserve et Il épargne par Sa grâce ; et Il égare qui Il veut, Il abandonne et Il éprouve par Sa justice.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <ul>
+            <li>Pour la guidée → c'est par <strong>Sa grâce</strong> (<span class="ar-inline">فَضْلًا</span>).</li>
+            <li>Pour l'égarement → c'est par <strong>Sa justice</strong> (<span class="ar-inline">عَدْلًا</span>).</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Article 25 -->
+      <article class="article-block" id="art-25">
+        <div class="matn-box">
+          <span class="matn-badge">25</span>
+          <p class="matn-arabic">وَكُلُّهُمْ يَتَقَلَّبُونَ فِي مَشِيئَتِهِ بَيْنَ فَضْلِهِ وَعَدْلِهِ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Et tout évolue selon Sa volonté entre Sa grâce et Sa justice.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            Le mot « cœur » (<em>qalb</em> / <span class="ar-inline">قَلْب</span>, de la même racine que <em>yataqallabūn</em>) signifie à l'origine « changer de direction / osciller ». Le cœur bouge sans cesse entre le bien et le mal : à nous de le tranquilliser. Toute sa vie, l'homme se trouve entre Paradis et Enfer, entre <em>ḥalāl</em> et <em>ḥarām</em>.
+          </p>
+        </div>
+      </article>
+
+      <!-- Article 26 -->
+      <article class="article-block" id="art-26">
+        <div class="matn-box">
+          <span class="matn-badge">26</span>
+          <p class="matn-arabic">وَهُوَ مُتَعَالٍ عَنِ الْأَضْدَادِ وَالْأَنْدَادِ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Il est infiniment au-dessus de tout contraire et de tout égal.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>Allah n'a ni opposé ni égaux : il n'y a pas de dualisme (deux principes opposés à égalité).</p>
+        </div>
+      </article>
+
+      <!-- Article 27 -->
+      <article class="article-block" id="art-27">
+        <div class="matn-box">
+          <span class="matn-badge">27</span>
+          <p class="matn-arabic">لَا رَادَّ لِقَضَائِهِ، وَلَا مُعَقِّبَ لِحُكْمِهِ، وَلَا غَالِبَ لِأَمْرِهِ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Nul ne repousse Son décret, nul ne révoque Son jugement, nul ne l'emporte sur Son commandement.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>Personne ne peut repousser le commandement d'Allah (exemple : la mort).</p>
+        </div>
+      </article>
+
+      <!-- Article 28 -->
+      <article class="article-block" id="art-28">
+        <div class="matn-box">
+          <span class="matn-badge">28</span>
+          <p class="matn-arabic">آمَنَّا بِذَلِكَ كُلِّهِ، وَأَيْقَنَّا أَنَّ كُلًّا مِنْ عِنْدِهِ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">Nous croyons en tout cela et nous avons la certitude que tout provient de Lui.</p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>Phrase de transition : tout ce qui a été énoncé depuis le début jusqu'ici fait partie de ce à quoi nous devons croire avec certitude.</p>
+        </div>
+      </article>
+
+      <div class="page-footer">
+        <span>Articles 22–28</span>
+        <span class="page-number">— 5 —</span>
+        <span>Feuille 5</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PAGE 7 (FEUILLE 6) : LA PROPHÉTIE DE MUHAMMAD (29, 30 & suite)
+         ================================================================ -->
+    <section class="book-page" id="page-6" data-page-index="7">
+      <div class="page-header">
+        <span>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</span>
+        <span class="page-header-ar">مَدْرَسَةُ دَارِ الْإِصْلَاحِ</span>
+      </div>
+
+      <p class="chapter-kicker">Chapitre VI</p>
+      <h2 class="chapter-title">La Prophétie de Muḥammad (ﷺ)</h2>
+
+      <!-- Article 29 -->
+      <article class="article-block" id="art-29">
+        <div class="matn-box">
+          <span class="matn-badge">29</span>
+          <p class="matn-arabic">وَإِنَّ مُحَمَّدًا عَبْدُهُ الْمُصْطَفَى، وَنَبِيُّهُ الْمُجْتَبَى، وَرَسُولُهُ الْمُرْتَضَى.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Et nous croyons que Muḥammad (ﷺ) est Son serviteur élu, Son prophète choisi et Son messager agréé.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            L'auteur attribue plusieurs qualités au Prophète (ﷺ) : le choix des mots et leur ordre ne sont pas anodins. Il a choisi en premier le titre de <strong>« serviteur »</strong> (<span class="ar-inline">عَبْدُهُ</span>), car c'est la plus noble qualité — celle d'adorer Allah et d'être au service des autres. Servir Allah ne se limite pas à l'adoration rituelle.
+          </p>
+          <p>
+            Toutes ces qualités sont inaccessibles par nos propres moyens, sauf celle d'être <strong>« agréé »</strong> (<em>al-murtaḍā</em>) — bien que nul ne puisse jamais être certain d'être agréé dans cette vie.
+          </p>
+
+          <p><strong>Différence entre un Messager (<em>Rasūl</em>) et un Prophète (<em>Nabī</em>) :</strong></p>
+          <table class="book-table">
+            <thead>
+              <tr>
+                <th>Avis</th>
+                <th>Messager (<em>Rasūl</em>)</th>
+                <th>Prophète (<em>Nabī</em>)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1<sup>er</sup> avis</strong></td>
+                <td>Reçoit une révélation avec un Livre / une législation nouvelle.</td>
+                <td>Reçoit une révélation sans nouveau Livre ; suit la loi (<em>sharīʿah</em>) du dernier messager (ex. : Zakariyyā suivait la loi de Mūsā).</td>
+              </tr>
+              <tr>
+                <td><strong>2<sup>e</sup> avis</strong></td>
+                <td>Envoyé à un peuple qui n'a pas encore reçu ce message (le Prophète Muḥammad ﷺ est le premier messager envoyé aux Quraysh).</td>
+                <td>Envoyé à un peuple auquel un message a déjà été transmis auparavant.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- Article 30 -->
+      <article class="article-block" id="art-30">
+        <div class="matn-box">
+          <span class="matn-badge">30</span>
+          <p class="matn-arabic">وَإِنَّهُ خَاتَمُ الْأَنْبِيَاءِ، وَإِمَامُ الْأَتْقِيَاءِ، وَسَيِّدُ الْمُرْسَلِينَ، وَحَبِيبُ رَبِّ الْعَالَمِينَ.</p>
+        </div>
+        <div class="translation-block">
+          <span class="block-label">Traduction</span>
+          <p class="translation-text">
+            Il est le sceau des prophètes, l'imam des pieux, le maître des messagers, le bien-aimé du Seigneur des mondes.
+          </p>
+        </div>
+        <div class="commentary-block">
+          <span class="block-label">Commentaires du cours</span>
+          <p>
+            <strong>Le Sceau des prophètes (<span class="ar-inline">خَاتَمُ الْأَنْبِيَاءِ</span>) :</strong> <em>Khātam</em> signifie clôture, fin, sceau, bague. Muḥammad (ﷺ) est le dernier prophète : il ferme « la porte des prophètes » et complète la religion.
+          </p>
+          <p>
+            L'Islam n'est pas une religion nouvelle inventée : c'est la religion d'origine. Le rôle du Prophète (ﷺ) était de remettre la religion à sa place initiale — ʿĪsā (عليه السلام) n'a pas enseigné un message fondamentalement différent. Il n'y a pas d'innovation : il s'agit de transmettre et de préserver la religion d'origine.
+          </p>
+          <p>
+            <strong>L'Imam des pieux :</strong> Tous les pieux suivent sa voie ; c'est dans son exemplarité que l'on trouve la piété. Tous les prophètes et messagers ont prié derrière lui.
+          </p>
+          <p>
+            <strong>Le Bien-aimé (<span class="ar-inline">حَبِيبٌ</span>) :</strong> Ce mot est lié à la racine de la « graine » (<span class="ar-inline">حَبَّة</span>). Métaphore d'une graine qui donne un arbre, lequel pousse et donne à son tour d'autres arbres jusqu'à former une forêt qui continue de s'étendre : un amour éternel et sans limite pour le Prophète (ﷺ).
+          </p>
+          <p>
+            <strong>Les 26 prophètes :</strong> Il est mentionné dans les notes le chiffre de <strong>26 prophètes</strong>.
+          </p>
+        </div>
+      </article>
+
+      <!-- Articles 31-34 du livret (pas encore traduits en cours) -->
+      <div class="upcoming-box">
+        <h3>Suite du livret (articles 31 à 34 — prochains cours)</h3>
+        <div class="upcoming-item">
+          <span class="matn-badge">31</span>
+          <p class="matn-arabic">وَكُلُّ دَعْوَى النُّبُوَّةِ بَعْدَهُ فَغَيٌّ وَهَوًى.</p>
+        </div>
+        <div class="upcoming-item">
+          <span class="matn-badge">32</span>
+          <p class="matn-arabic">وَهُوَ الْمَبْعُوثُ إِلَى عَامَّةِ الْجِنِّ وَكَافَّةِ الْوَرَى، بِالْحَقِّ وَالْهُدَى، وَبِالنُّورِ وَالضِّيَاءِ.</p>
+        </div>
+        <div class="upcoming-item">
+          <span class="matn-badge">33</span>
+          <p class="matn-arabic">وَإِنَّ الْقُرْآنَ كَلَامُ اللهِ، مِنْهُ بَدَا بِلَا كَيْفِيَّةٍ قَوْلًا، وَأَنْزَلَهُ عَلَى رَسُولِهِ وَحْيًا، وَصَدَّقَهُ الْمُؤْمِنُونَ عَلَى ذَلِكَ حَقًّا، وَأَيْقَنُوا أَنَّهُ كَلَامُ اللهِ تَعَالَى بِالْحَقِيقَةِ، لَيْسَ بِمَخْلُوقٍ كَكَلَامِ الْبَرِيَّةِ، فَمَنْ سَمِعَهُ فَزَعَمَ أَنَّهُ كَلَامُ الْبَشَرِ فَقَدْ كَفَرَ، وَقَدْ ذَمَّهُ اللهُ وَعَابَهُ وَأَوْعَدَهُ بِسَقَرَ، حَيْثُ قَالَ تَعَالَى: ﴿سَأُصْلِيهِ سَقَرَ﴾ [المدثر: 26]، فَلَمَّا أَوْعَدَ اللهُ بِسَقَرَ لِمَنْ قَالَ: ﴿إِنْ هَذَا إِلَّا قَوْلُ الْبَشَرِ﴾ [المدثر: 25]، عَلِمْنَا وَأَيْقَنَّا أَنَّهُ قَوْلُ خَالِقِ الْبَشَرِ، وَلَا يُشْبِهُ قَوْلَ الْبَشَرِ. وَمَنْ وَصَفَ اللهَ بِمَعْنًى مِنْ مَعَانِي الْبَشَرِ فَقَدْ كَفَرَ، فَمَنْ أَبْصَرَ هَذَا اعْتَبَرَ، وَعَنْ مِثْلِ قَوْلِ الْكُفَّارِ انْزَجَرَ، وَعَلِمَ أَنَّهُ بِصِفَاتِهِ لَيْسَ كَالْبَشَرِ.</p>
+        </div>
+        <div class="upcoming-item">
+          <span class="matn-badge">34</span>
+          <p class="matn-arabic">وَالرُّؤْيَةُ حَقٌّ لِأَهْلِ الْجَنَّةِ، بِغَيْرِ إِحَاطَةٍ وَلَا كَيْفِيَّةٍ، كَمَا نَطَقَ بِهِ كِتَابُ رَبِّنَا: ﴿وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ * إِلَى رَبِّهَا نَاظِرَةٌ﴾ [القيامة: 22-23]، وَتَفْسِيرُهُ عَلَى مَا أَرَادَهُ اللهُ تَعَالَى وَعَلِمَهُ.</p>
+        </div>
+      </div>
+
+      <div class="page-footer">
+        <span>Articles 29–30 (et 31–34)</span>
+        <span class="page-number">— 6 —</span>
+        <span>Feuille 6</span>
+      </div>
+    </section>
+
+    <!-- Navigation inférieure en mode livre -->
+    <div class="book-nav-bottom">
+      <button type="button" class="btn" id="btn-prev-bottom">← Page précédente</button>
+      <span id="page-indicator" style="font-family: var(--font-sans); font-size: 0.85rem; color: var(--ink-muted);">Page 1 / 8</span>
+      <button type="button" class="btn btn-primary" id="btn-next-bottom">Page suivante →</button>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    Livret d'étude — <em>Al-ʿAqīdah aṭ-Ṭaḥāwiyyah</em> (Madrassah Dar El Islah)
+  </footer>
+
+  <!-- Modal d'avertissement à l'ouverture -->
+  <div class="modal-backdrop" id="disclaimer-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <p class="modal-kicker">Avertissement</p>
+      <h2 class="modal-title" id="modal-title">Note au lecteur</h2>
+      <p class="modal-text">
+        Ce site a été réalisé à partir des notes d'un étudiant prises pendant le cours. Il peut contenir des erreurs, des imprécisions ou des oublis.
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="btn-close-modal">J'ai compris, ouvrir le livre</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

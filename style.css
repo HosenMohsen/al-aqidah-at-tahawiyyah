@@ -1,0 +1,743 @@
+/* ==========================================================================
+   Al-'Aqīdah aṭ-Ṭaḥāwiyyah — Style Livre (Light Mode)
+   ========================================================================== */
+
+:root {
+  --bg-desk: #efeae0;
+  --bg-page: #fffdf8;
+  --bg-card: #f8f4eb;
+  --bg-note: #f3efe6;
+  --ink-main: #221f1a;
+  --ink-muted: #655d52;
+  --ink-light: #8d8477;
+  --accent: #1d5669;       /* Bleu-vert inspiré de Dar El Islah */
+  --accent-soft: #e7f0f3;
+  --gold: #a57b37;
+  --border: #dfd6c7;
+  --border-strong: #c8bca8;
+  --shadow-book: 0 12px 36px rgba(45, 36, 22, 0.12), 0 2px 6px rgba(45, 36, 22, 0.06);
+
+  --font-serif: "Crimson Pro", Georgia, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-arabic: "Amiri", "Scheherazade New", "Traditional Arabic", "Geeza Pro", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-desk);
+  background-image: radial-gradient(circle at top, #f6f2e9 0%, #e7e0d3 100%);
+  color: var(--ink-main);
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+/* Barre supérieure sobre */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(255, 253, 248, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding: 0.65rem 1.25rem;
+}
+
+.topbar-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--ink-main);
+}
+
+.brand-ar {
+  font-family: var(--font-arabic);
+  font-size: 1.25rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.brand-fr {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 500;
+  padding: 0.42rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--ink-main);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #164453;
+  border-color: #164453;
+  color: #ffffff;
+}
+
+/* Sommaire dépliant */
+.toc-panel {
+  max-width: 900px;
+  margin: 0.75rem auto 0;
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: none;
+}
+
+.toc-panel.open {
+  display: block;
+}
+
+.toc-title {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin: 0 0 0.75rem;
+}
+
+.toc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.5rem;
+}
+
+.toc-link {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: var(--bg-card);
+  color: var(--ink-main);
+  text-decoration: none;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.toc-link:hover,
+.toc-link.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.toc-num {
+  font-weight: 700;
+  color: var(--gold);
+  min-width: 1.5rem;
+}
+
+/* Conteneur principal du livre */
+.book-wrapper {
+  max-width: 840px;
+  margin: 1.75rem auto 3rem;
+  padding: 0 1rem;
+}
+
+.book-page {
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--border-strong); /* Effet reliure de livre */
+  border-radius: 4px 10px 10px 4px;
+  box-shadow: var(--shadow-book);
+  padding: 2.5rem 2.75rem 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+/* Mode livre (une page à la fois) */
+body.mode-book .book-page {
+  display: none;
+}
+
+body.mode-book .book-page.active-page {
+  display: block;
+  animation: fadePage 0.22s ease-out;
+}
+
+@keyframes fadePage {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* En-tête de page façon livret */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+}
+
+.page-header-ar {
+  font-family: var(--font-arabic);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink-muted);
+}
+
+/* Page de couverture */
+.cover-page {
+  text-align: center;
+  padding-top: 3rem;
+  padding-bottom: 2.5rem;
+}
+
+.cover-emblem {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+
+.cover-title-ar {
+  font-family: var(--font-arabic);
+  font-size: 3rem;
+  line-height: 1.4;
+  color: var(--accent);
+  margin: 0 0 0.4rem;
+}
+
+.cover-title-fr {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem;
+  color: var(--ink-main);
+}
+
+.cover-subtitle {
+  font-style: italic;
+  color: var(--ink-muted);
+  margin: 0 0 2rem;
+  font-size: 1.08rem;
+}
+
+.cover-divider {
+  width: 90px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  margin: 1.75rem auto;
+}
+
+.intro-box {
+  text-align: left;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.4rem 1.6rem;
+  margin: 1.5rem 0;
+}
+
+.intro-box h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+}
+
+.intro-box p {
+  margin: 0 0 0.75rem;
+}
+
+.intro-box p:last-child {
+  margin-bottom: 0;
+}
+
+.intro-box ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.intro-box li {
+  margin-bottom: 0.45rem;
+}
+
+/* Page Auteur */
+.chapter-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.chapter-title {
+  font-size: 1.85rem;
+  margin: 0 0 0.4rem;
+  color: var(--ink-main);
+}
+
+.chapter-subtitle-ar {
+  font-family: var(--font-arabic);
+  font-size: 1.45rem;
+  color: var(--accent);
+  margin: 0 0 1.5rem;
+  direction: rtl;
+  text-align: right;
+}
+
+.author-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.author-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.fact-item {
+  border-left: 2px solid var(--gold);
+  padding-left: 0.75rem;
+}
+
+.fact-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-light);
+}
+
+.fact-value {
+  font-weight: 600;
+  color: var(--ink-main);
+}
+
+.section-heading {
+  font-size: 1.25rem;
+  color: var(--accent);
+  margin: 1.75rem 0 0.6rem;
+  border-bottom: 1px dashed var(--border-strong);
+  padding-bottom: 0.25rem;
+}
+
+.note-precision {
+  background: #fdf8ec;
+  border: 1px solid #e6d6b3;
+  border-left: 4px solid var(--gold);
+  border-radius: 6px;
+  padding: 0.85rem 1.1rem;
+  font-size: 0.96rem;
+  margin: 1rem 0;
+}
+
+/* Articles du livre */
+.article-block {
+  margin-bottom: 2.25rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.article-block:last-of-type {
+  border-bottom: none;
+  margin-bottom: 1rem;
+}
+
+/* Encadré arabe fidèle à la mise en page du livret */
+.matn-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  background: var(--bg-page);
+  border: 1.5px solid var(--ink-muted);
+  border-radius: 8px;
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 0.85rem;
+}
+
+.matn-badge {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--ink-main);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.25rem;
+}
+
+.matn-badge.letter {
+  background: var(--accent);
+  border-radius: 6px;
+}
+
+.matn-arabic {
+  flex: 1;
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-arabic);
+  font-size: 1.48rem;
+  line-height: 2;
+  color: var(--ink-main);
+  margin: 0;
+}
+
+/* Traduction */
+.translation-block {
+  padding: 0.35rem 0.25rem 0.35rem 1rem;
+  border-left: 3px solid var(--accent);
+  margin-bottom: 0.85rem;
+}
+
+.block-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+  margin-bottom: 0.15rem;
+}
+
+.translation-text {
+  margin: 0;
+  font-size: 1.08rem;
+  color: var(--ink-main);
+}
+
+/* Commentaires tirés des notes */
+.commentary-block {
+  background: var(--bg-note);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.85rem 1.15rem;
+  font-size: 0.98rem;
+  color: #342f28;
+}
+
+.commentary-block .block-label {
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.commentary-block p {
+  margin: 0 0 0.55rem;
+}
+
+.commentary-block p:last-child {
+  margin-bottom: 0;
+}
+
+.commentary-block ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.commentary-block li {
+  margin-bottom: 0.35rem;
+}
+
+.ar-inline {
+  font-family: var(--font-arabic);
+  font-size: 1.18rem;
+  direction: rtl;
+  unicode-bidi: isolate;
+  color: var(--accent);
+  padding: 0 0.15rem;
+}
+
+/* Tableau comparatif simple */
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.94rem;
+  background: var(--bg-page);
+}
+
+.book-table th,
+.book-table td {
+  border: 1px solid var(--border-strong);
+  padding: 0.5rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.book-table th {
+  background: var(--bg-card);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+
+/* Schéma du destin (reproduction propre du schéma des notes) */
+.diagram-box {
+  background: var(--bg-page);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 0.9rem;
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+.diagram-caption {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-top: 0.4rem;
+}
+
+/* Suite du livret (articles 31-34 non encore étudiés) */
+.upcoming-box {
+  background: var(--bg-card);
+  border: 1px dashed var(--border-strong);
+  border-radius: 8px;
+  padding: 1.15rem 1.35rem;
+  margin-top: 2rem;
+}
+
+.upcoming-box h3 {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  margin: 0 0 0.75rem;
+}
+
+.upcoming-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.upcoming-item .matn-arabic {
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+
+/* Pied de page du livre */
+.page-footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+}
+
+.page-number {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--ink-muted);
+}
+
+/* Barre de navigation basse en mode livre */
+.book-nav-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+body:not(.mode-book) .book-nav-bottom {
+  display: none;
+}
+
+.site-footer {
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--ink-light);
+  padding: 0 1rem 2.5rem;
+}
+
+/* Modal d'avertissement */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(34, 31, 26, 0.45);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 460px;
+  background: var(--bg-page);
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--gold);
+  border-radius: 10px;
+  box-shadow: 0 18px 48px rgba(34, 31, 26, 0.22);
+  padding: 1.65rem 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.modal-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin: 0 0 0.25rem;
+}
+
+.modal-title {
+  font-size: 1.5rem;
+  margin: 0 0 0.75rem;
+  color: var(--ink-main);
+}
+
+.modal-text {
+  margin: 0 0 1.35rem;
+  color: var(--ink-muted);
+  font-size: 1.04rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 640px) {
+  .book-page {
+    padding: 1.5rem 1.15rem 1.25rem;
+    border-left-width: 4px;
+  }
+
+  .cover-title-ar {
+    font-size: 2.2rem;
+  }
+
+  .cover-title-fr {
+    font-size: 1.55rem;
+  }
+
+  .matn-arabic {
+    font-size: 1.28rem;
+    line-height: 1.85;
+  }
+
+  .matn-box {
+    padding: 0.75rem 0.85rem;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+  .topbar,
+  .toc-panel,
+  .book-nav-bottom {
+    display: none !important;
+  }
+  .book-page {
+    display: block !important;
+    box-shadow: none;
+    border: none;
+    page-break-after: always;
+  }
+}
